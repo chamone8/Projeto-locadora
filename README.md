@@ -51,6 +51,7 @@ CREATE TABLE automoveis (
     dataCriacao DATETIME DEFAULT GETDATE(),
     dataAlteracao DATETIME NULL
 );
+```
 📌 Tecnologias Utilizadas
 Backend
 
@@ -116,7 +117,7 @@ http://localhost:5173
 
 📌 Roadmap
 
- Configurar SQL Server + SSMS
+ Configurar SQL Server + SSMS https://www.youtube.com/watch?v=QOXiRS1yWhE
 
  Criar banco ProjetoLocadoraLucas
 
